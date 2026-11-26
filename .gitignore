@@ -1,0 +1,11 @@
+# Ignore IDEA and GoLand
+.idea/
+
+*.iml
+*.xml
+
+# Ignore log files
+*.log
+
+# Ignore environment variables
+.env   
