@@ -24,6 +24,8 @@ func main() {
 	numarr2 := [5]int{1, 2}          //partially initialized
 	numarr3 := [5]int{1, 2, 3, 4, 5} //fully initialized
 
+	numarr1 = {10, 20 40, 80, 100}
+
 	fmt.Println(numarr1)
 	fmt.Println(numarr2)
 	fmt.Println(numarr3)
